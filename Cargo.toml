@@ -7,6 +7,7 @@ version = "0.3.1"
 authors = ["Matthias Hörmann <matthias.hoermann@saltation.com>"]
 edition = "2024"
 rust-version = "1.94.0"
+publish = true
 repository = "https://github.com/taladar/ldap-macros"
 keywords = ["ldap", "schema", "ldap3"]
 categories = ["parsing"]
@@ -21,8 +22,8 @@ quote = "1.0.47"
 syn = { version = "3.0.10", features = ["full"] }
 
 [dev-dependencies]
-ldap-types = "0.8.0"
-ldap-utils = "0.8.0"
+ldap-types = "0.8.1"
+ldap-utils = "0.8.1"
 ldap3 = "0.12.1"
 tokio = { version = "1.54.1", features = ["full"] }
 
