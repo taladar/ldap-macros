@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.3 - 2026-12-04 12:13:04Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update dependencies, fixes yanked pin-project-lite 0.2.18
+
 ## 0.3.2 - 2026-11-23 12:03:12Z
 
 ### ⚙️ Miscellaneous Tasks
