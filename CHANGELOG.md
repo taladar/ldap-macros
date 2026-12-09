@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.5 - 2026-12-09 09:43:53Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update dependencies, fixes yanked serde 1.0.229
+
 ## 0.3.4 - 2026-12-08 08:44:20Z
 
 ### ⚙️ Miscellaneous Tasks
